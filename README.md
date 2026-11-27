@@ -15,6 +15,12 @@ The data for this project comes from the ShuttleSet dataset, which is publicly a
 <img width="521" height="321" alt="Screenshot 2026-11-27 at 3 25 56 PM" src="https://github.com/user-attachments/assets/ed3ffcd4-2814-4670-9aeb-220bdc214ca9" />
 
 **Figure 2.** This scatterplot shows the relationship between smash success rate and win percentage, with the color gradient representing the number of matches played. The nearly horizontal regression line suggests little to no linear relationship between the two variables.
+## Statistical Modeling
+<img width="467" height="228" alt="Screenshot 2026-11-27 at 4 06 59 PM" src="https://github.com/user-attachments/assets/9cce77ce-a78e-4fe6-a65d-11a365d19fb8" />
+
+
+**Model 1.** Multiple linear regression of win percentage on smash frequency and success rate.
+
 ## Analysis
 I chose to perform correlation and linear regression analysis to determine whether smash frequency or smash success rate is a better predictor of win percentage. With a sample size of 35 professional badminton players, these techniques help measure the strength and direction of the relationship between offensive performance and competitive success in badminton.
 
