@@ -7,3 +7,8 @@ Dataset: https://github.com/wywyWang/CoachAI-Projects/tree/main
 ## Visualization
 
 <img width="516" height="318" alt="Screenshot 2026-11-26 at 6 27 02 PM" src="https://github.com/user-attachments/assets/3c06b5a7-6224-4ab2-80e1-1cfb52e43bae" />
+
+
+<img width="521" height="321" alt="Screenshot 2026-11-27 at 3 25 56 PM" src="https://github.com/user-attachments/assets/ed3ffcd4-2814-4670-9aeb-220bdc214ca9" />
+
+## Analysis
