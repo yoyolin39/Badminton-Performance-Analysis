@@ -3,7 +3,7 @@
 For this project, I wanted to explore the relationship between offensive strategies in badminton and player performance. Since smashing is one of the most common offensive shots, I was curious about how its frequency and effectiveness relate to a player's win percentage. This led me to my main research question. Is there a relationship between how often and how successfully badminton players smash and their win percentage, and which variable has a stronger correlation with winning? By analyzing professional badminton match data, I hope to determine which variable is a better predictor of player success.
 
 Dataset: https://github.com/wywyWang/CoachAI-Projects/tree/main
-## Data Source 
+## Data Process
 The data for this project comes from the ShuttleSet dataset, which is publicly available through the CoachAI-Projects repository on GitHub. This dataset records detailed information about professional badminton matches, including shot types, player performance, and match outcomes. The original CSV files were downloaded and combined into a single dataset containing statistics for 35 professional players, including smash frequency, smash success rate, matches played, and win percentage. The combined dataset was then imported into R for visualization and statistical analysis.
 
 ## Visualization
